@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <h2>公开主页</h2>
+  <ul>
+    {{ with .Params.github }}<li>GitHub：<a href="{{ . }}" rel="noopener">{{ . }}</a></li>{{ end }}
+    {{ with .Params.modelscope }}<li>魔搭：<a href="{{ . }}" rel="noopener">{{ . }}</a></li>{{ end }}
+  </ul>
+</article>
+{{ end }}
