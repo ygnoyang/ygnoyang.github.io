@@ -1,0 +1,14 @@
+baseURL = "https://ygnoyang.github.io/"
+languageCode = "zh-CN"
+defaultContentLanguage = "zh-cn"
+hasCJKLanguage = true
+title = "养猫的老魏"
+enableRobotsTXT = true
+enableGitInfo = false
+[params]
+  description = "个人实测记录与互链归档"
+  author = "养猫的老魏"
+  github = "https://github.com/ygnoyang"
+  modelscope = "https://modelscope.cn/profile/ygnoyang"
+[markup.goldmark.renderer]
+  unsafe = false
