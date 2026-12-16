@@ -1,0 +1,13 @@
+{{ define "main" }}
+  <h1>{{ .Site.Title }}</h1>
+  <p>{{ .Site.Params.description }}</p>
+  <ul class="post-list">
+    {{ range where .Site.RegularPages "Section" "posts" }}
+      <li>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <div class="post-meta">{{ .Date.Format "2006-01-02" }}</div>
+        {{ with .Summary }}<div>{{ . }}</div>{{ end }}
+      </li>
+    {{ end }}
+  </ul>
+{{ end }}
