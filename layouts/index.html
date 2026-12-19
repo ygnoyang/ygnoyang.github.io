@@ -1,6 +1,17 @@
 {{ define "main" }}
   <h1>{{ .Site.Title }}</h1>
-  <p>{{ .Site.Params.description }}</p>
+  <p>武汉老魏，爱折腾。AI、免费云主机、智能家居，数据都是自己测的，不编。</p>
+  <p>贵的 AI 普通人用不起，也用不上。咱们普通人，以最小的成本，办最大的事儿。</p>
+  <p>家里有只布偶猫，叫哆唻咪。</p>
+
+  <h2>我在折腾什么</h2>
+  <ul>
+    <li><strong>免费 AI 额度怎么攒一起用</strong>：十几个免费小弟，一个窗口全用上。</li>
+    <li><strong>免费云主机</strong>：4 核 24G 会不会被反薅、为什么不收钱，自己测过才写。</li>
+    <li><strong>智能家居</strong>：家里设备自己管，够用、能长期服务，不为折腾而折腾。</li>
+  </ul>
+
+  <h2>实测记录</h2>
   <ul class="post-list">
     {{ range where .Site.RegularPages "Section" "posts" }}
       <li>
@@ -10,4 +21,15 @@
       </li>
     {{ end }}
   </ul>
+
+  <h2>各平台</h2>
+  <ul>
+    <li>抖音：简介里挂着 weichengyang.cn 的那个号，就是我。</li>
+    <li>GitHub：<a href="https://github.com/ygnoyang">github.com/ygnoyang</a></li>
+    <li>魔搭：<a href="https://modelscope.cn/profile/ygnoyang">modelscope.cn/profile/ygnoyang</a></li>
+    <li>邮箱：<a href="mailto:hello@weichengyang.cn">hello@weichengyang.cn</a></li>
+  </ul>
+
+  <h2>原则</h2>
+  <p>只写自己动手做过、测过的；未验证的会标注，不编造。不公开任何 IP、账号、密钥或家里私密数据。</p>
 {{ end }}
