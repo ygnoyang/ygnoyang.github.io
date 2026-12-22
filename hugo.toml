@@ -6,7 +6,7 @@ title = "养猫的老魏"
 enableRobotsTXT = true
 enableGitInfo = false
 [params]
-  description = "个人实测记录与互链归档"
+  description = "普通人老魏的使用分享：AI工具、智能家居，自己用自己测，数据不编"
   author = "养猫的老魏"
   github = "https://github.com/ygnoyang"
   modelscope = "https://modelscope.cn/profile/ygnoyang"
